@@ -44,6 +44,7 @@ ALWAYS
 		ACTION_DEFINE_ARRAY c-aranreload BEGIN setup c-aranw END
 		LAF HANDLE_CHARSETS
 			INT_VAR
+			from_utf8 = 1
 			infer_charset = 1
 			STR_VAR
 				tra_path = EVAL ~%MOD_FOLDER%/tra~
@@ -58,6 +59,11 @@ LANGUAGE	~English~
 			~english~ 
 			~aranw\tra\english\c-aranw.tra~ 
 			~aranw\tra\english\setup.tra~ /* Contains text strings displayed during the installation: TP2, Components, etc., encoded for _win32 (cp1252), _osx (utf-8 no BOM), or _unix (utf-8 no BOM) */ 
+
+LANGUAGE	~Simplified Chinese~ 
+			~schinese~ 
+			~aranw\tra\schinese\c-aranw.tra~ 
+			~aranw\tra\schinese\setup.tra~
 
 
 /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\

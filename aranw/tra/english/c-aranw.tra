@@ -14401,3 +14401,13 @@ The Broken Sword Inn turned out to be a productive visit. It looks like there ar
 @14008 = ~[PC] I do not envy you. You never got to put down roots.~
 @14009 = ~[PC] I can see you as a small boy, whacking at the side of the wagon with a wooden sword, learning how to swear and pestering everyone with questions.~
 @14010 = ~[PC] I would like to find some stability, and stop all of this whirlwhind around me, but nothing will ever change.~
+
+@14011 = ~[ARAN] Now, we be supposed to have a big talk here about marriage an' such. But for now, do you think you might marry me someday?~ // @14011
+
+@14012 = ~[PC] Yes!~ // @14012
+
+@14013 = ~[PC] No!~ // @14013
+
+@14014 = ~[PC] Never!!~ // @14014
+
+@14015 = ~[ARAN] Aye then. That be th' way things will be, then. Until I bring it up in th' next talk, that is.~ // @14015
